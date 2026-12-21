@@ -173,12 +173,3 @@ g435_mv.cpp   исходник (C++17, WinAPI)
 g435_mv.exe   собранный статический exe для x64, ~19 КБ
 README.md     этот файл
 ```
-
-## Источники
-
-Протокол и команды описаны не с нуля, вот материалы, по которым всё собиралось:
-
-- [endes — USB HID Down the rabbit hole: Logitech G435 dongle](https://dev.to/endes/usb-hid-down-the-rabbit-hole-logitech-g435-dongle-33if) и [список PA-команд](https://gist.github.com/endes0/21193c55e2e38c9b3e3a95492380059c) — разбор официальной утилиты G435Update.
-- [deddroid/logitech-g435-battery](https://github.com/deddroid/logitech-g435-battery) — протокол, дампы ответов и последовательность чтения для `0acb`.
-- [portyporty/g435-battery-percentage](https://github.com/portyporty/g435-battery-percentage) — транспорт для `0adf`.
-- [GotardoN1/G435-Companion](https://github.com/GotardoN1/G435-Companion) — чтение заряда через Bluetooth.
